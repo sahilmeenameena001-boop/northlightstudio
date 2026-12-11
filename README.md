@@ -31,7 +31,7 @@ video exists in `public/media/films`.
 
 ## To confirm with the client
 
-- The logo is a placeholder mark drawn for this build. Replace the paths in `src/marks.js` with the real logo.
+- The logo comes from the two PDFs in `LOGO/`: the square mark is the main logo and it morphs into the circle mark (`src/marks.js`).
 - Client and project names were read from file names and frames: check IIT Delhi (festival name), DP World Tour,
   Shiv Nadar, ProcDNA, "Summit stage reel" (file was named IIM C) and the Foot Locker film.
 - No email or address was supplied, so the site lists phones and Instagram only.

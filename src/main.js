@@ -1,5 +1,6 @@
 import '@fontsource-variable/bricolage-grotesque/standard.css';
 import '@fontsource-variable/instrument-sans/standard.css';
+import '@fontsource-variable/bodoni-moda/index.css';
 import './style.css';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -47,7 +48,7 @@ function lighting() {
 /* ---------- Logo morphs */
 function morphLoop(path, shapes, { hold = 1.1, dur = 0.9 } = {}) {
   const tl = gsap.timeline({ repeat: -1, defaults: { duration: dur, ease: 'power3.inOut' } });
-  shapes.forEach((s) => tl.to(path, { morphSVG: { shape: MARKS[s], type: 'rotational' } }, `+=${hold}`));
+  shapes.forEach((s) => tl.to(path, { morphSVG: MARKS[s] }, `+=${hold}`));
   return tl;
 }
 
@@ -55,7 +56,7 @@ function brandMark() {
   const brand = $('.brand');
   const path = $('.brand .mark__shape');
   if (!path || reduce) return;
-  const tl = gsap.timeline({ paused: true, defaults: { duration: 0.6, ease: 'power3.inOut' } }).to(path, { morphSVG: MARKS.star, rotate: 90, transformOrigin: '50% 50%' });
+  const tl = gsap.timeline({ paused: true, defaults: { duration: 0.6, ease: 'power3.inOut' } }).to(path, { morphSVG: MARKS.circle });
   brand.addEventListener('pointerenter', () => tl.play());
   brand.addEventListener('pointerleave', () => tl.reverse());
 }
@@ -63,10 +64,10 @@ function brandMark() {
 function footMark() {
   const path = $('.foot .mark__shape');
   if (!path || reduce) return;
-  const tl = morphLoop(path, ['frame', 'play', 'n', 'star']);
+  const tl = morphLoop(path, ['circle', 'square'], { hold: 1.4 });
   ScrollTrigger.create({ trigger: '.foot', start: 'top bottom', onToggle: (s) => (s.isActive ? tl.play() : tl.pause()) });
   $$('.founder .mark__shape').forEach((p, i) => {
-    const t = morphLoop(p, i ? ['play', 'n', 'star'] : ['frame', 'n', 'star'], { hold: 1.6 });
+    const t = morphLoop(p, ['circle', 'square'], { hold: 1.6 + i * 0.5 });
     ScrollTrigger.create({ trigger: p, start: 'top bottom', end: 'bottom top', onToggle: (s) => (s.isActive ? t.play() : t.pause()) });
   });
 }
@@ -94,8 +95,8 @@ function opening(done) {
   const word = $('.loader__word', loader);
   gsap.timeline({ defaults: { ease: 'power3.inOut' } })
     .from(path, { scale: 0, transformOrigin: '50% 50%', duration: 0.5, ease: 'back.out(2)' })
-    .to(path, { morphSVG: MARKS.star, rotate: 180, transformOrigin: '50% 50%', duration: 0.8 }, '+=0.15')
-    .to(path, { morphSVG: MARKS.n, rotate: 360, duration: 0.8 }, '+=0.35')
+    .to(path, { morphSVG: MARKS.circle, duration: 0.9 }, '+=0.15')
+    .to(path, { morphSVG: MARKS.square, duration: 0.9 }, '+=0.5')
     .to(word, { width: 'auto', duration: 0.9, ease: 'expo.inOut' }, '-=0.25')
     .to(loader, { clipPath: 'circle(0% at 50% 50%)', duration: 0.9, onStart: () => { lenis?.start(); done(); } }, '+=0.5')
     .set(loader, { display: 'none' });

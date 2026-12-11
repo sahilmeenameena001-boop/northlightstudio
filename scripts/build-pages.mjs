@@ -16,8 +16,8 @@ const clientOf = (id) => clients.find((c) => c.films.some((f) => f.id === id));
 const photosOf = (c) => (c.photos || []).map((id) => (media.photos[c.photoSet] || []).find((p) => p.id === id)).filter(Boolean);
 const cover = (c) => (c.films[0] && film(c.films[0].id).poster ? film(c.films[0].id) : photosOf(c)[0] ? { poster: photosOf(c)[0].src, small: photosOf(c)[0].small, w: photosOf(c)[0].w, h: photosOf(c)[0].h } : {});
 
-const mark = (cls = '', shape = 'n') =>
-  `<svg class="mark ${cls}" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__shape" d="${MARKS[shape]}"/></svg>`;
+const mark = (cls = '', shape = 'square') =>
+  `<svg class="mark ${cls}" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__shape" fill-rule="evenodd" d="${MARKS[shape]}"/></svg>`;
 
 function filmCard(f, c, { eager = false } = {}) {
   const m = film(f.id);
@@ -76,7 +76,7 @@ ${body}
 </main>
 <footer class="foot" data-theme="dark">
   <div class="foot__top">
-    <div class="foot__mark">${mark('foot__svg', 'star')}</div>
+    <div class="foot__mark">${mark('foot__svg')}</div>
     <div class="foot__call">
       <p class="foot__lead">Have a date in the diary?</p>
       <a class="foot__big" href="/contact/">Book the crew</a>
@@ -305,7 +305,7 @@ ${cta}`;
 <section class="founders" data-theme="dark">
   <h2 data-split>Who you will be talking to</h2>
   <div class="founders__grid">${site.people
-    .map((p) => `<article class="founder">${mark('founder__mark', 'star')}<p class="founder__role">${p.role}</p><h3>${p.name}</h3><a class="link link--light" href="tel:${p.tel}">${p.phone}</a></article>`)
+    .map((p) => `<article class="founder">${mark('founder__mark')}<p class="founder__role">${p.role}</p><h3>${p.name}</h3><a class="link link--light" href="tel:${p.tel}">${p.phone}</a></article>`)
     .join('')}</div>
 </section>
 <section class="values" data-theme="day">
@@ -352,5 +352,5 @@ shell({
 });
 
 writeFileSync(resolve(root, 'pages.json'), JSON.stringify(pages, null, 1));
-writeFileSync(resolve(root, 'public/favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0b0e11"/><path transform="translate(14 14) scale(.72)" fill="#f2f5f6" d="${MARKS.n}"/></svg>`);
+writeFileSync(resolve(root, 'public/favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#f4efe2"/><path transform="translate(10 10) scale(.8)" fill="#0b0e11" fill-rule="evenodd" d="${MARKS.square}"/></svg>`);
 console.log(`built ${pages.length} pages`);
