@@ -1,0 +1,7 @@
+node_modules
+dist
+_source/video
+_source/photos
+_source/tools/fetch.log
+*.part
+.DS_Store
