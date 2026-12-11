@@ -9,206 +9,206 @@
   "brand-icn": {
    "poster": "/media/films/brand-icn.webp",
    "small": "/media/films/brand-icn-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "conference": {
    "poster": "/media/films/conference.webp",
    "small": "/media/films/conference-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "devfolio-x-ethindia-1-o": {
    "poster": "/media/films/devfolio-x-ethindia-1-o.webp",
    "small": "/media/films/devfolio-x-ethindia-1-o-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1920,
+   "h": 1080
   },
   "f1-wella-video": {
    "poster": "/media/films/f1-wella-video.webp",
    "small": "/media/films/f1-wella-video-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "fatima-sana-wah-taj-final": {
    "poster": "/media/films/fatima-sana-wah-taj-final.webp",
    "small": "/media/films/fatima-sana-wah-taj-final-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "first-story-final": {
    "poster": "/media/films/first-story-final.webp",
    "small": "/media/films/first-story-final-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "hop-aftermovie": {
    "poster": "/media/films/hop-aftermovie.webp",
    "small": "/media/films/hop-aftermovie-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1920,
+   "h": 1080
   },
   "iim-c": {
    "poster": "/media/films/iim-c.webp",
    "small": "/media/films/iim-c-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "iit-delhi": {
    "poster": "/media/films/iit-delhi.webp",
    "small": "/media/films/iit-delhi-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1600,
+   "h": 900
   },
   "iit-delhi-aftermovie": {
    "poster": "/media/films/iit-delhi-aftermovie.webp",
    "small": "/media/films/iit-delhi-aftermovie-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1600,
+   "h": 900
   },
   "iit-delhi-day-01-recap": {
    "poster": "/media/films/iit-delhi-day-01-recap.webp",
    "small": "/media/films/iit-delhi-day-01-recap-s.webp",
-   "w": 1400,
-   "h": 1050
+   "w": 1440,
+   "h": 1080
   },
   "iit-delhi-day-2-recap": {
    "poster": "/media/films/iit-delhi-day-2-recap.webp",
    "small": "/media/films/iit-delhi-day-2-recap-s.webp",
-   "w": 1400,
-   "h": 1050
+   "w": 1440,
+   "h": 1080
   },
   "iit-delhi-day-3-recap": {
    "poster": "/media/films/iit-delhi-day-3-recap.webp",
    "small": "/media/films/iit-delhi-day-3-recap-s.webp",
-   "w": 1400,
-   "h": 1050
+   "w": 1440,
+   "h": 1080
   },
   "jim-corbett-annual-outing-1-0": {
    "poster": "/media/films/jim-corbett-annual-outing-1-0.webp",
    "small": "/media/films/jim-corbett-annual-outing-1-0-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1920,
+   "h": 1080
   },
   "junior-clinic-1-0": {
    "poster": "/media/films/junior-clinic-1-0.webp",
    "small": "/media/films/junior-clinic-1-0-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "junior-clinic-2": {
    "poster": "/media/films/junior-clinic-2.webp",
    "small": "/media/films/junior-clinic-2-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "kathak-triveni": {
    "poster": "/media/films/kathak-triveni.webp",
    "small": "/media/films/kathak-triveni-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1600,
+   "h": 900
   },
   "kriti-wah-taj-final-1-0": {
    "poster": "/media/films/kriti-wah-taj-final-1-0.webp",
    "small": "/media/films/kriti-wah-taj-final-1-0-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "loreal-nykaaland-1-10": {
    "poster": "/media/films/loreal-nykaaland-1-10.webp",
    "small": "/media/films/loreal-nykaaland-1-10-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "main": {
    "poster": "/media/films/main.webp",
    "small": "/media/films/main-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1920,
+   "h": 1080
   },
   "nykaa-land-reel-1-1": {
    "poster": "/media/films/nykaa-land-reel-1-1.webp",
    "small": "/media/films/nykaa-land-reel-1-1-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "prerna-h-m-store-launch-7": {
    "poster": "/media/films/prerna-h-m-store-launch-7.webp",
    "small": "/media/films/prerna-h-m-store-launch-7-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "radhika-das-aftermovie": {
    "poster": "/media/films/radhika-das-aftermovie.webp",
    "small": "/media/films/radhika-das-aftermovie-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1600,
+   "h": 900
   },
   "reel-1": {
    "poster": "/media/films/reel-1.webp",
    "small": "/media/films/reel-1-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "reel-2": {
    "poster": "/media/films/reel-2.webp",
    "small": "/media/films/reel-2-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "reel-3": {
    "poster": "/media/films/reel-3.webp",
    "small": "/media/films/reel-3-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "school-1-8": {
    "poster": "/media/films/school-1-8.webp",
    "small": "/media/films/school-1-8-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1920,
+   "h": 1080
   },
   "second-story-2": {
    "poster": "/media/films/second-story-2.webp",
    "small": "/media/films/second-story-2-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "shiv-nadar-8-0": {
    "poster": "/media/films/shiv-nadar-8-0.webp",
    "small": "/media/films/shiv-nadar-8-0-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1600,
+   "h": 900
   },
   "smk-ride-helmet": {
    "poster": "/media/films/smk-ride-helmet.webp",
    "small": "/media/films/smk-ride-helmet-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1920,
+   "h": 1080
   },
   "upalina-h-m-store-launch-10": {
    "poster": "/media/films/upalina-h-m-store-launch-10.webp",
    "small": "/media/films/upalina-h-m-store-launch-10-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "v1": {
    "poster": "/media/films/v1.webp",
    "small": "/media/films/v1-s.webp",
-   "w": 1400,
-   "h": 788
+   "w": 1600,
+   "h": 900
   },
   "vishal-reel": {
    "poster": "/media/films/vishal-reel.webp",
    "small": "/media/films/vishal-reel-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "vishal-reel-1": {
    "poster": "/media/films/vishal-reel-1.webp",
    "small": "/media/films/vishal-reel-1-s.webp",
-   "w": 720,
-   "h": 1280
+   "w": 1080,
+   "h": 1920
   },
   "whatsapp-video-2026-08-30-at-00-32-39": {
    "poster": "/media/films/whatsapp-video-2026-08-30-at-00-32-39.webp",
@@ -223,212 +223,218 @@
     "id": "dsc-7462",
     "src": "/media/keysight/dsc-7462.webp",
     "small": "/media/keysight/dsc-7462-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7548",
     "src": "/media/keysight/dsc-7548.webp",
     "small": "/media/keysight/dsc-7548-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7559",
     "src": "/media/keysight/dsc-7559.webp",
     "small": "/media/keysight/dsc-7559-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7565",
     "src": "/media/keysight/dsc-7565.webp",
     "small": "/media/keysight/dsc-7565-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7577",
     "src": "/media/keysight/dsc-7577.webp",
     "small": "/media/keysight/dsc-7577-s.webp",
-    "w": 1800,
-    "h": 2400
+    "w": 2400,
+    "h": 3200
    },
    {
     "id": "dsc-7600",
     "src": "/media/keysight/dsc-7600.webp",
     "small": "/media/keysight/dsc-7600-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-7629",
     "src": "/media/keysight/dsc-7629.webp",
     "small": "/media/keysight/dsc-7629-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7638",
     "src": "/media/keysight/dsc-7638.webp",
     "small": "/media/keysight/dsc-7638-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-7660",
     "src": "/media/keysight/dsc-7660.webp",
     "small": "/media/keysight/dsc-7660-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7748",
     "src": "/media/keysight/dsc-7748.webp",
     "small": "/media/keysight/dsc-7748-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-7771",
     "src": "/media/keysight/dsc-7771.webp",
     "small": "/media/keysight/dsc-7771-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7772",
     "src": "/media/keysight/dsc-7772.webp",
     "small": "/media/keysight/dsc-7772-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7774",
     "src": "/media/keysight/dsc-7774.webp",
     "small": "/media/keysight/dsc-7774-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7776",
     "src": "/media/keysight/dsc-7776.webp",
     "small": "/media/keysight/dsc-7776-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7788",
     "src": "/media/keysight/dsc-7788.webp",
     "small": "/media/keysight/dsc-7788-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7808",
     "src": "/media/keysight/dsc-7808.webp",
     "small": "/media/keysight/dsc-7808-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7823",
     "src": "/media/keysight/dsc-7823.webp",
     "small": "/media/keysight/dsc-7823-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-7832",
     "src": "/media/keysight/dsc-7832.webp",
     "small": "/media/keysight/dsc-7832-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7834",
     "src": "/media/keysight/dsc-7834.webp",
     "small": "/media/keysight/dsc-7834-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7853",
     "src": "/media/keysight/dsc-7853.webp",
     "small": "/media/keysight/dsc-7853-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-7946",
     "src": "/media/keysight/dsc-7946.webp",
     "small": "/media/keysight/dsc-7946-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-8051",
     "src": "/media/keysight/dsc-8051.webp",
     "small": "/media/keysight/dsc-8051-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-8081",
     "src": "/media/keysight/dsc-8081.webp",
     "small": "/media/keysight/dsc-8081-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-8090",
     "src": "/media/keysight/dsc-8090.webp",
     "small": "/media/keysight/dsc-8090-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-8094",
     "src": "/media/keysight/dsc-8094.webp",
     "small": "/media/keysight/dsc-8094-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-8122",
     "src": "/media/keysight/dsc-8122.webp",
     "small": "/media/keysight/dsc-8122-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-8127",
     "src": "/media/keysight/dsc-8127.webp",
     "small": "/media/keysight/dsc-8127-s.webp",
-    "w": 1800,
-    "h": 2250
+    "w": 2400,
+    "h": 3000
    },
    {
     "id": "dsc-8133",
     "src": "/media/keysight/dsc-8133.webp",
     "small": "/media/keysight/dsc-8133-s.webp",
-    "w": 1800,
-    "h": 2400
+    "w": 2400,
+    "h": 3200
    },
    {
     "id": "dsc-8180",
     "src": "/media/keysight/dsc-8180.webp",
     "small": "/media/keysight/dsc-8180-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    },
    {
     "id": "dsc-8256",
     "src": "/media/keysight/dsc-8256.webp",
     "small": "/media/keysight/dsc-8256-s.webp",
-    "w": 1800,
-    "h": 1200
+    "w": 2400,
+    "h": 1600
    }
   ]
+ },
+ "reel": {
+  "src": "/media/reel.mp4",
+  "kind": "stills",
+  "clips": 10,
+  "mb": 10.2
  }
 }

@@ -163,6 +163,12 @@ function heroSetup() {
     label.textContent = slides[i].dataset.label;
   };
   label.textContent = slides[0]?.dataset.label || '';
+  const video = $('.hero__video', hero);
+  if (video && reduce) { video.removeAttribute('autoplay'); video.pause(); }
+  if (video && !reduce) {
+    video.play().catch(() => {});
+    ScrollTrigger.create({ trigger: hero, start: 'top bottom', end: 'bottom top', onToggle: (s) => (s.isActive ? video.play().catch(() => {}) : video.pause()) });
+  }
   if (slides.length > 1 && !reduce) setInterval(() => document.visibilityState === 'visible' && show(i + 1), 4200);
 
   const t0 = performance.now();
@@ -350,10 +356,14 @@ function pointer() {
   const px = gsap.quickTo(peek, 'x', { duration: 0.6, ease: 'power3' });
   const py = gsap.quickTo(peek, 'y', { duration: 0.6, ease: 'power3' });
   addEventListener('pointermove', (e) => { px(e.clientX + innerWidth * 0.12); py(e.clientY); });
+  const hide = () => gsap.to(peek, { opacity: 0, scale: 0.7, duration: 0.25, overwrite: true });
   rows.forEach((r) => {
-    r.addEventListener('pointerenter', () => { img.src = r.dataset.preview; gsap.to(peek, { opacity: 1, scale: 1, rotate: gsap.utils.random(-5, 5), duration: 0.5, ease: EASE }); });
-    r.addEventListener('pointerleave', () => gsap.to(peek, { opacity: 0, scale: 0.7, duration: 0.35 }));
+    r.addEventListener('pointerenter', () => { img.src = r.dataset.preview; gsap.to(peek, { opacity: 1, scale: 1, rotate: gsap.utils.random(-5, 5), duration: 0.5, ease: EASE, overwrite: true }); });
+    r.addEventListener('pointerleave', hide);
   });
+  // Scrolling moves the rows out from under the pointer without a pointerleave, so put the preview away.
+  addEventListener('scroll', hide, { passive: true });
+  addEventListener('wheel', hide, { passive: true });
 }
 
 /* ---------- Contact form: opens WhatsApp with the brief written out */

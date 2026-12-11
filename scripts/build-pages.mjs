@@ -153,7 +153,9 @@ const marquee = `<section class="brands" data-theme="day" aria-label="Brands we 
   const body = `<section class="hero" data-theme="dark">
   <div class="hero__stage">
     <div class="hero__frame">
-      ${slides.map((id, i) => `<img class="hero__slide${i ? '' : ' is-on'}" src="${film(id).poster}" alt="" data-label="${esc(clientOf(id)?.name || '')}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">`).join('\n      ')}
+      ${media.reel
+        ? `<video class="hero__slide hero__video is-on" src="${media.reel.src}" poster="${film(slides[0]).poster}" autoplay muted loop playsinline preload="auto" data-label="Showreel"></video>`
+        : slides.map((id, i) => `<img class="hero__slide${i ? '' : ' is-on'}" src="${film(id).poster}" alt="" data-label="${esc(clientOf(id)?.name || '')}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">`).join('\n      ')}
     </div>
     <div class="hud" aria-hidden="true">
       <i class="hud__c hud__c--tl"></i><i class="hud__c hud__c--tr"></i><i class="hud__c hud__c--bl"></i><i class="hud__c hud__c--br"></i>
@@ -266,7 +268,7 @@ ${ph.length ? `<section class="gallery" data-theme="dark">
 
 // ---------- Services
 {
-  const pic = ['iit-delhi-aftermovie', 'smk-ride-helmet', 'reel-2', 'hop-aftermovie'];
+  const pic = ['iit-delhi-aftermovie', 'smk-ride-helmet', 'iit-delhi-day-2-recap', 'hop-aftermovie'];
   const kphoto = (media.photos.keysight || []).find((p) => p.id === 'dsc-8256');
   const body = `<section class="top" data-theme="day">
   <h1 class="top__title" data-split>Services</h1>
